@@ -3,9 +3,9 @@ package com.example.basedatos.model
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
-@Entity("usuarios_table")
+@Entity(tableName = "usuarios")
 data class Usuario(
-@PrimaryKey(autoGenerate = true) val id: Int= 0,
-val nombre: String,
-val edad: Int
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,
+    val nombre: String,
+    val edad: Int
 )

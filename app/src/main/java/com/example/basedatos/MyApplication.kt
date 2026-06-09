@@ -1,9 +1,10 @@
-package com.example.basedatos
+package com.example.basedatos.db
 
 import android.app.Application
 import android.content.Context
 import androidx.room.Room
-import com.example.basedatos.db.AppDatabase
+import com.example.basedatos.AppDatabase
+
 
 class MyApplication : Application() {
     companion object{

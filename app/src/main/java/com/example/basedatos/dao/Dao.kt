@@ -8,7 +8,11 @@ import com.example.basedatos.model.Usuario
 @Dao
 interface UsuarioDao {
     @Insert
-    suspend fun insertarUsuario(usuario: Usuario)
-    @Query("SELECT * FROM usuarios_table")
-    suspend fun obtenerUsuarios(): List<Usuario>
+    suspend fun insertUsuario(usuario: Usuario)
+
+    @Query("SELECT * FROM usuarios")
+    suspend fun getAllUsuarios(): List<Usuario>
+
+    @Query("SELECT * FROM usuarios WHERE nombre LIKE :nombre")
+    suspend fun buscarPorNombre(nombre: String): List<Usuario>
 }
